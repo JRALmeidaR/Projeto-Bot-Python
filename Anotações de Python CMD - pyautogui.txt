@@ -1,0 +1,35 @@
+Anotações de Python CMD - pyautogui clic
+
+- pip install mouseinfo
+- python
+- from mouseinfo import mouseInfo
+- mouseInfo()
+
+---------------------------------------------------------
+- pip install pyautogui
+- pip install pandas
+- pip isntall pywin32
+
+----------------------------------------------------------
+
+ctrl + U K C - seleciona para comentar
+ctrl + U K U - desfaz o comentario
+
+----------------------------------------------------------
+
+Links 
+
+https://www.youtube.com/watch?v=UtkPIpov6h8&ab_channel=DevAprender%7CJhonatandeSouza
+
+https://cadastro-produtos-devaprender.netlify.app/
+
+----------------------------------------------------------
+MINI CURSO DE PYTHON AUTOMAÇÃO E EXECUTÁVEL
+
+https://pages.hashtagtreinamentos.com/minicurso-python-automacao-obrigado?blog=1n4033rer&video=3dep762tr
+
+----------------------------------------------------------
+Transformar o arquivo python em .exe
+
+- pyinstaller --onefile "Nome do arquivo"
+
